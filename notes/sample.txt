@@ -1,0 +1,5 @@
+A stack is a data structure that follows last in, first out order. Push adds an item and pop removes it.
+
+A queue follows first in, first out order. Items join at the rear and leave from the front.
+
+A primary key uniquely identifies each row in a database table.
